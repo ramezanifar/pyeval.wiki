@@ -29,6 +29,3 @@ Boolean operations:
 | : OR     example : b1 | b2 as OR(b1,b2)
 ! : NOT    example : !b      as NOT(b)
 
-Functions:
-
-
