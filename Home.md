@@ -10,11 +10,11 @@ This inspired me to work on this project. Currently the expression should be in 
 
 This is the list of supported operations at the moment:
 ## Arithmetic operations:
-+ : ADD    example : 1+2 as ADD(1,2) </br>
-- : SUB    example : 1-2 as SUB(1,2) </br>
-x : MUL    example : 1X2 as MUL(1,2) </br>
-/ : DIV    example : 1/2 as DIV(1,2) </br>
-^ : POW    example : 1^2 as POW(1,2) </br>
++ : ADD    example : 1+2 as ADD(1,2)  
+- : SUB    example : 1-2 as SUB(1,2)  
+x : MUL    example : 1X2 as MUL(1,2)  
+/ : DIV    example : 1/2 as DIV(1,2)  
+^ : POW    example : 1^2 as POW(1,2)  
 
 ## Comparisions:
 >  : GT    example : 1>2  as GT(1,2)
